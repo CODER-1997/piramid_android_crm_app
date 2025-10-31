@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365477302624",
+    "project_id": "piramidcrm-e77e4",
+    "storage_bucket": "piramidcrm-e77e4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365477302624:android:47abd690f9ae3cb761ce05",
+        "android_client_info": {
+          "package_name": "ozodbek.crm.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmhPXDg4JMWPUC-k4DItTrLtvCDFYsskI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
